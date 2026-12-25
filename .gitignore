@@ -18,3 +18,9 @@ build/
 *.egg-info/
 .DS_Store
 Thumbs.db
+# Security hardening — exclude secrets, keys, local DBs & artifacts
+*.pem
+*.key
+*.sqlite
+*.db
+node_modules/

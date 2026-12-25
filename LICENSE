@@ -1,21 +1,21 @@
-MIT License
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
 
-Copyright (c) 2026 Aditya Sanjay Agrawal
+Copyright © 2026 Aditya Sanjay Agrawal. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This repository, including all source code, assets, documentation, designs,
+and associated materials (collectively, the "Work"), is the exclusive
+proprietary property of Aditya Sanjay Agrawal.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+No permission is granted to any person or entity to:
+  1. Copy, reproduce, or duplicate any part of the Work.
+  2. Modify, adapt, translate, or create derivative works based on the Work.
+  3. Distribute, publish, display, transmit, rent, lease, or sublicense the Work.
+  4. Reverse-engineer, decompile, disassemble, or attempt to derive the source
+     code or underlying ideas of the Work, except where prohibited by applicable law.
+  5. Use the Work for any commercial or non-commercial purpose.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Any unauthorized use, reproduction, or distribution of the Work without prior
+express written permission from Aditya Sanjay Agrawal is strictly prohibited
+and may result in civil and/or criminal penalties.
+
+For licensing inquiries, please contact the repository owner through GitHub.

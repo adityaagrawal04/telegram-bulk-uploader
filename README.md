@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/FastAPI-Dashboard-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Turbo_Engine-16x_Parallel-FF6B6B?style=for-the-badge&logo=speedtest&logoColor=white" />
   <img src="https://img.shields.io/badge/Rate--Limit_Shield-Active_%26_Enforced-2ed573?style=for-the-badge&logo=shield" />
-  <img src="https://img.shields.io/badge/License-MIT-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-red.svg />
 </p>
 
 <h3 align="center">
@@ -301,4 +301,4 @@ Contributions, bug reports, and feature proposals are warmly welcome!
 
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+This project is proprietary — All Rights Reserved (see LICENSE) — see the [LICENSE](LICENSE) file for details.
